@@ -1,0 +1,1 @@
+Copy-Item "C:\path\to\your\profile.jpg" "public\profile.jpg"
