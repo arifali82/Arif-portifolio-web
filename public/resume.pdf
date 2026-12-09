@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3808 >>
+stream
+q 0.100 0.110 0.120 rg 0 724 595 118 re f Q
+q 0.910 0.340 0.200 rg 0 724 8 118 re f Q
+BT /F2 28 Tf 1.000 1.000 1.000 rg 1 0 0 1 48 795 Tm (ARIF ALI) Tj ET
+BT /F2 10 Tf 1.000 0.690 0.550 rg 1 0 0 1 49 773 Tm (BCA STUDENT  |  DATA SCIENCE ENTHUSIAST) Tj ET
+BT /F1 9 Tf 0.910 0.920 0.930 rg 1 0 0 1 49 749 Tm (Firozabad, Uttar Pradesh, India  |  +91 82736 19031) Tj ET
+BT /F1 9 Tf 0.910 0.920 0.930 rg 1 0 0 1 49 734 Tm (arifali87903@gmail.com  |  github.com/arifali82) Tj ET
+BT /F2 10 Tf 0.860 0.290 0.170 rg 1 0 0 1 48 695 Tm (PROFILE) Tj ET
+q 0.840 0.840 0.840 RG 0.7 w 48 688 m 547 688 l S Q
+BT /F1 8.8 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 675 Tm (BCA student in the 5th semester focused on data analysis and practical computing. Building hands-on) Tj ET
+BT /F1 8.8 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 663 Tm (skills in Python, SQL, and machine learning, with project experience exploring datasets,) Tj ET
+BT /F1 8.8 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 651 Tm (communicating findings, and developing introductory predictive models.) Tj ET
+BT /F2 10 Tf 0.860 0.290 0.170 rg 1 0 0 1 48 624 Tm (SKILLS) Tj ET
+q 0.840 0.840 0.840 RG 0.7 w 48 617 m 547 617 l S Q
+BT /F1 8.8 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 604 Tm (Python, Pandas, NumPy, Matplotlib, scikit-learn, SQL / MySQL, C++, C, Java) Tj ET
+BT /F1 8.8 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 590 Tm (HTML / CSS, Git, MS Excel, Jupyter Notebook) Tj ET
+BT /F2 10 Tf 0.860 0.290 0.170 rg 1 0 0 1 48 565 Tm (SELECTED PROJECTS) Tj ET
+q 0.840 0.840 0.840 RG 0.7 w 48 558 m 547 558 l S Q
+BT /F2 10 Tf 0.100 0.110 0.120 rg 1 0 0 1 48 545 Tm (EDA - Sales Dataset Analysis) Tj ET
+BT /F1 8.5 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 530 Tm (Cleaned and explored retail sales data with Python, Pandas, and Matplotlib; identified regional) Tj ET
+BT /F1 8.5 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 519 Tm (performance and seasonal trends to support inventory decisions.) Tj ET
+BT /F2 10 Tf 0.100 0.110 0.120 rg 1 0 0 1 48 495 Tm (Student Performance Predictor) Tj ET
+BT /F1 8.5 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 480 Tm (Built a linear regression model to predict exam scores from study hours and attendance; achieved an) Tj ET
+BT /F1 8.5 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 469 Tm (R-squared value of 0.82.) Tj ET
+BT /F2 10 Tf 0.100 0.110 0.120 rg 1 0 0 1 48 449 Tm (BCA Coursework - Database Design) Tj ET
+BT /F1 8.5 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 434 Tm (Designed normalized database schemas and wrote MySQL queries using joins and aggregation; applied third) Tj ET
+BT /F1 8.5 Tf 0.160 0.170 0.180 rg 1 0 0 1 48 423 Tm (normal form principles.) Tj ET
+BT /F2 10 Tf 0.860 0.290 0.170 rg 1 0 0 1 48 400 Tm (EDUCATION) Tj ET
+q 0.840 0.840 0.840 RG 0.7 w 48 393 m 547 393 l S Q
+BT /F2 9.5 Tf 0.100 0.110 0.120 rg 1 0 0 1 48 380 Tm (Bachelor of Computer Applications \(BCA\)  |  2024-2027) Tj ET
+BT /F1 8.5 Tf 0.380 0.400 0.420 rg 1 0 0 1 48 365 Tm (J.S. University, Shikohabad, Firozabad  |  Current CGPA: 7.98  |  5th semester) Tj ET
+BT /F2 9.5 Tf 0.100 0.110 0.120 rg 1 0 0 1 48 340 Tm (Intermediate - Science  |  2024) Tj ET
+BT /F1 8.5 Tf 0.380 0.400 0.420 rg 1 0 0 1 48 325 Tm (Urban Public Inter College, Aligarh  |  73.6%) Tj ET
+BT /F2 9.5 Tf 0.100 0.110 0.120 rg 1 0 0 1 48 300 Tm (Secondary Education  |  2022) Tj ET
+BT /F1 8.5 Tf 0.380 0.400 0.420 rg 1 0 0 1 48 285 Tm (Ideal Public School, Shikohabad  |  76.8%) Tj ET
+BT /F2 10 Tf 0.860 0.290 0.170 rg 1 0 0 1 48 255 Tm (CERTIFICATION) Tj ET
+q 0.840 0.840 0.840 RG 0.7 w 48 248 m 547 248 l S Q
+BT /F2 9.5 Tf 0.100 0.110 0.120 rg 1 0 0 1 48 235 Tm (The Ultimate Job Ready Data Science Course) Tj ET
+BT /F1 8.5 Tf 0.380 0.400 0.420 rg 1 0 0 1 48 220 Tm (CodeWithHarry  |  Completed June 2026) Tj ET
+q 0.910 0.340 0.200 RG 1.2 w 48 190 m 547 190 l S Q
+BT /F1 8 Tf 0.380 0.400 0.420 rg 1 0 0 1 48 174 Tm (Arif Ali  |  Resume) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4256
+%%EOF

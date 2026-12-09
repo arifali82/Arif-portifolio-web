@@ -39,8 +39,8 @@ export default function Hero() {
         <h1 id="gsap-hero-title">
           Data is<br />
           <span className="italic">messy.</span><br />
-          <span className="outline">I make it</span><br />
-          <span className="italic">clear.</span>
+          Find the<br />
+          <span className="italic">signal.</span>
         </h1>
         <p className="hero-desc" id="gsap-hero-desc">
           {text}
@@ -53,13 +53,20 @@ export default function Hero() {
           <a href="mailto:arifali87903@gmail.com" className="btn btn-download magnetic">
             <i className="fas fa-envelope"></i> Contact Me
           </a>
+          <a
+            href="/resume.pdf"
+            download="Arif-Ali-Resume.pdf"
+            className="btn btn-download magnetic"
+          >
+            <i className="fas fa-download"></i> Download Resume
+          </a>
         </div>
       </div>
 
       <div className="hero-right" id="gsap-hero-right">
         <div className="hero-portrait">
           <Image
-            src="/profile.jpg"
+            src="/arif-ali.jpeg"
             alt="Arif Ali — Data Science Enthusiast"
             width={768}
             height={994}

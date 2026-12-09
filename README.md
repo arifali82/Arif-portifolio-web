@@ -1,7 +1,8 @@
 # Arif Ali Portfolio
 
 A Next.js App Router portfolio for Arif Ali. The profile image is served from
-`public/profile.jpg`; the site uses Next.js, React, and TypeScript.
+`public/arif-ali.jpeg`, and the downloadable resume is `public/resume.pdf`. The
+site uses Next.js, React, and TypeScript.
 
 ## Run locally
 

@@ -194,8 +194,8 @@ export default function WorkSection() {
           <div>
             <h3>Personal Portfolio</h3>
             <p>
-              Built from scratch with clean typography, smooth animations, and full dark
-              mode.
+              Built from scratch with clean typography, smooth animations, and a focused
+              dark theme.
             </p>
             <span className="card-metric">⚡ 100% hand-coded</span>
           </div>

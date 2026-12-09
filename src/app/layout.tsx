@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Arif Ali — Data Science & BCA Portfolio",
     description: "BCA 5th semester student turning messy data into clear decisions.",
-    images: ["/profile.jpg"],
+    images: ["/arif-ali.jpeg"],
   },
   icons: {
     icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e8572a'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' font-style='italic' fill='white' text-anchor='middle'>A</text></svg>",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="light" suppressHydrationWarning>
+    <html lang="en">
       <head>
         <link
           rel="stylesheet"

@@ -17,11 +17,9 @@ export default function ParticleCanvas() {
     const count = 70;
     const connectionDistance = 120;
     const mouseRadius = 150;
-
-    const getColor = () =>
-      document.documentElement.getAttribute("data-theme") === "dark"
-        ? "255, 107, 61"
-        : "232, 87, 42";
+    const color = getComputedStyle(document.documentElement)
+      .getPropertyValue("--particle-color")
+      .trim();
 
     for (let i = 0; i < count; i++) {
       particles.push({
@@ -50,7 +48,6 @@ export default function ParticleCanvas() {
 
     let rafId: number;
     const animate = () => {
-      const color = getColor();
       ctx.clearRect(0, 0, width, height);
 
       particles.forEach((p) => {

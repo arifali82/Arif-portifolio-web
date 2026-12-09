@@ -1,18 +1,14 @@
 "use client";
 import { useState } from "react";
-import { useTheme } from "@/hooks/useTheme";
 
 const links = [
-  { href: "#work", label: "Work" },
-  { href: "#cert", label: "Cert" },
-  { href: "#skills", label: "Skills" },
+  { href: "#top", label: "Home" },
   { href: "#education", label: "Education" },
   { href: "#contact", label: "Contact" },
 ];
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const { toggleTheme } = useTheme();
 
   return (
     <>
@@ -32,18 +28,10 @@ export default function Navbar() {
             className="menu-toggle"
             onClick={() => setOpen(true)}
             aria-label="Open menu"
+            aria-expanded={open}
+            aria-controls="mobile-menu"
           >
             <i className="fas fa-bars"></i>
-          </button>
-          <button
-            className="theme-toggle"
-            onClick={toggleTheme}
-            aria-label="Toggle theme"
-          >
-            <span className="knob">
-              <i className="fas fa-moon" aria-hidden="true"></i>
-              <i className="fas fa-sun" aria-hidden="true"></i>
-            </span>
           </button>
         </div>
       </nav>
@@ -52,7 +40,11 @@ export default function Navbar() {
         className={`mobile-overlay ${open ? "open" : ""}`}
         onClick={() => setOpen(false)}
       />
-      <div className={`mobile-menu ${open ? "open" : ""}`}>
+      <nav
+        className={`mobile-menu ${open ? "open" : ""}`}
+        id="mobile-menu"
+        aria-label="Mobile navigation"
+      >
         <button
           className="close-btn"
           onClick={() => setOpen(false)}
@@ -62,10 +54,10 @@ export default function Navbar() {
         </button>
         {links.map((link) => (
           <a key={link.href} href={link.href} onClick={() => setOpen(false)}>
-            {link.label === "Cert" ? "Certification" : link.label}
+            {link.label}
           </a>
         ))}
-      </div>
+      </nav>
     </>
   );
 }
